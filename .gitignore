@@ -1,0 +1,8 @@
+/env/.env*
+/keys/*.json
+/.idea
+/.idea/*
+/media/
+/db/*.db
+/db/*.sqlite3
+/logs/
